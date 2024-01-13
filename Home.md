@@ -35,3 +35,30 @@ Welcome to the Pandas---Pyplot wiki!
 
 <img width="545" alt="Screen Shot 2024-01-13 at 3 34 22 PM" src="https://github.com/mousavibehnam85/Pandas---Pyplot/assets/154640858/bb473135-c5bb-4674-8cd7-997a11722f35">
 
+     #Grouping by region and calculating the mean
+     region_means = happiness_data.groupby('Country or region')['Score'].mean()
+     print(region_means)
+
+<img width="694" alt="Screen Shot 2024-01-13 at 3 36 26 PM" src="https://github.com/mousavibehnam85/Pandas---Pyplot/assets/154640858/fc52feb8-7e35-420f-8e96-81a0e9a7e5b3">
+
+
+     #creating a bar plot for creating score of average happiness for every region
+     plt.figure(figsize=(15,6))
+     region_means.plot(kind='bar')
+     plt.title('Av HAP PER REG')
+     plt.xlabel('Region')
+     plt.ylabel('Score')
+     plt.xticks(rotation=90, fontsize=6)
+     plt.show()
+
+<img width="1004" alt="Screen Shot 2024-01-13 at 3 38 08 PM" src="https://github.com/mousavibehnam85/Pandas---Pyplot/assets/154640858/59cc06d3-8601-4f97-97f9-fe610009f97b">
+
+     plt.scatter(happiness_data['GDP per capita'], happiness_data['Score'])
+     plt.title('GDP per capita Vs. H-Score')
+     plt.xlabel('GDP per capita')
+     plt.ylabel('Happiness Score')
+     plt.show()
+
+<img width="628" alt="Screen Shot 2024-01-13 at 3 40 04 PM" src="https://github.com/mousavibehnam85/Pandas---Pyplot/assets/154640858/ba96b8cd-1b4c-487f-bd69-7047a75a74d4">
+
+
